@@ -13,7 +13,7 @@ OutputBaseFilename=MediaConverterProSetup
 Compression=lzma
 SolidCompression=yes
 SetupIconFile=icono.ico
-UninstallDisplayIcon={app}\icono.ico
+UninstallDisplayIcon={app}\icono.ico,0
 ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
 LicenseFile=license.txt
@@ -42,6 +42,7 @@ Source: "ffmpeg\convert_*.ps1"; DestDir: "{app}"; Flags: ignoreversion
 Source: "license.txt"; DestDir: "{app}"; Flags: ignoreversion
 Source: "info_before.txt"; DestDir: "{app}"; Flags: ignoreversion
 Source: "info_after.txt"; DestDir: "{app}"; Flags: ignoreversion
+Source: "icono.ico"; DestDir: "{app}"; Flags: ignoreversion
 
 [Registry]
 ; *************** Para archivos MP4 ***************
