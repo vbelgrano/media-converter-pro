@@ -1,0 +1,26 @@
+END USER LICENSE AGREEMENT - MEDIACONVERTER PRO
+
+1. GRANT OF LICENSE
+discovirtual.es grants you a non-exclusive, non-transferable license to use MediaConverter Pro for personal and non-commercial purposes.
+
+2. RESTRICTIONS
+You may not:
+- Reverse engineer, decompile, or disassemble the software
+- Redistribute, sublicense, or commercially exploit the software
+- Modify or create derivative works without explicit authorization
+- Remove any copyright or proprietary notices
+
+3. INTELLECTUAL PROPERTY
+All intellectual property rights remain the exclusive property of discovirtual.es. This product includes FFmpeg licensed under LGPL/GPL. © FFmpeg contributors.
+
+4. NO WARRANTY
+The software is provided "AS IS" without any warranties, expressed or implied. discovirtual.es shall not be liable for any damages arising from the use of this software.
+
+5. SUPPORT
+Technical support available at: https://www.discovirtual.es
+
+6. DONATIONS
+Optional donations support future development and maintenance:
+https://www.paypal.com/donate/?hosted_button_id=TG99EUMZWEE2G
+
+By proceeding with installation, you accept all terms of this agreement.

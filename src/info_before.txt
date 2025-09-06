@@ -1,0 +1,13 @@
+MEDIACONVERTER PRO - Installation
+
+✔ Audio/Video file conversion via right-click context menu
+✔ Multiple format support for media files
+✔ Fast and efficient conversion processing
+✔ Windows Explorer integration + PowerShell automation
+
+SYSTEM REQUIREMENTS:
+• Windows 10+ 64-bit • PowerShell 5.0+ • 100MB disk space
+
+📦 Includes: FFmpeg + Conversion scripts
+
+🔧 Easily extendable to support additional formats
