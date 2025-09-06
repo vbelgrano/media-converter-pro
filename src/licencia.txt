@@ -1,0 +1,16 @@
+ACUERDO DE LICENCIA DE MEDIACONVERTER PRO
+
+1. LICENCIA
+discovirtual.es concede una licencia limitada para usar este software.
+
+2. RESTRICCIONES
+No descompilar, reverse engineer ni distribuir sin autorización.
+
+3. LIMITACIÓN DE RESPONSABILIDAD
+Software proporcionado "tal cual". discovirtual.es no se hace responsable 
+de daños por el uso de esta aplicación.
+
+4. DERECHOS DE AUTOR
+FFmpeg está bajo licencia LGPL/GPL. © contribuidores de FFmpeg.
+
+Al instalar, acepta estos términos.
