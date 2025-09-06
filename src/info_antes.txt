@@ -1,0 +1,11 @@
+MEDIACONVERTER PRO v1.5.0
+
+Características:
+- Conversión M4A a MP3 desde menú contextual
+- Conversión MP4 a GIF desde menú contextual
+- Interfaz completamente integrada en Windows
+- Procesamiento rápido y eficiente
+
+Requisitos:
+- Windows 10 o superior
+- PowerShell 5.0+
