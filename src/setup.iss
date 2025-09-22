@@ -97,6 +97,28 @@ Root: HKCR; Subkey: "SystemFileAssociations\.mp3\shell\MediaConverterPro\shell\0
 Root: HKCR; Subkey: "SystemFileAssociations\.mp3\shell\MediaConverterPro\shell\00donar"; ValueType: string; ValueName: "Icon"; ValueData: "shell32.dll,176"; Flags: uninsdeletekey
 Root: HKCR; Subkey: "SystemFileAssociations\.mp3\shell\MediaConverterPro\shell\00donar\command"; ValueType: string; ValueName: ""; ValueData: "cmd.exe /c start https://www.paypal.com/donate/?hosted_button_id=TG99EUMZWEE2G"; Flags: uninsdeletekey
 
+; *************** Para archivos MKV ***************
+Root: HKCR; Subkey: "SystemFileAssociations\.mkv\shell\MediaConverterPro"; ValueType: string; ValueName: "MUIVerb"; ValueData: "MediaConverter Pro"; Flags: uninsdeletekey
+Root: HKCR; Subkey: "SystemFileAssociations\.mkv\shell\MediaConverterPro"; ValueType: string; ValueName: "SubCommands"; ValueData: ""; Flags: uninsdeletekey
+Root: HKCR; Subkey: "SystemFileAssociations\.mkv\shell\MediaConverterPro"; ValueType: string; ValueName: "Icon"; ValueData: "{app}\icono.ico"; Flags: uninsdeletekey
+; Subcomandos para MKV
+Root: HKCR; Subkey: "SystemFileAssociations\.mkv\shell\MediaConverterPro\shell\converth264"; ValueType: string; ValueName: "MUIVerb"; ValueData: "Comprimir a MP4 (H.264)"; Flags: uninsdeletekey
+Root: HKCR; Subkey: "SystemFileAssociations\.mkv\shell\MediaConverterPro\shell\converth264\command"; ValueType: string; ValueName: ""; ValueData: "powershell.exe -ExecutionPolicy Bypass -WindowStyle Hidden -File ""{app}\convert_mkv_to_mp4_h264.ps1"" ""%1"""; Flags: uninsdeletekey
+
+Root: HKCR; Subkey: "SystemFileAssociations\.mkv\shell\MediaConverterPro\shell\converth265"; ValueType: string; ValueName: "MUIVerb"; ValueData: "Comprimir a MP4 (H.265)"; Flags: uninsdeletekey
+Root: HKCR; Subkey: "SystemFileAssociations\.mkv\shell\MediaConverterPro\shell\converth265\command"; ValueType: string; ValueName: ""; ValueData: "powershell.exe -ExecutionPolicy Bypass -WindowStyle Hidden -File ""{app}\convert_mkv_to_mp4_h265.ps1"" ""%1"""; Flags: uninsdeletekey
+
+Root: HKCR; Subkey: "SystemFileAssociations\.mkv\shell\MediaConverterPro\shell\convertmp3"; ValueType: string; ValueName: "MUIVerb"; ValueData: "Extraer audio a MP3"; Flags: uninsdeletekey
+Root: HKCR; Subkey: "SystemFileAssociations\.mkv\shell\MediaConverterPro\shell\convertmp3\command"; ValueType: string; ValueName: ""; ValueData: "powershell.exe -ExecutionPolicy Bypass -WindowStyle Hidden -File ""{app}\convert_mkv_to_mp3.ps1"" ""%1"""; Flags: uninsdeletekey
+
+Root: HKCR; Subkey: "SystemFileAssociations\.mkv\shell\MediaConverterPro\shell\convertwav"; ValueType: string; ValueName: "MUIVerb"; ValueData: "Extraer audio a WAV"; Flags: uninsdeletekey
+Root: HKCR; Subkey: "SystemFileAssociations\.mkv\shell\MediaConverterPro\shell\convertwav\command"; ValueType: string; ValueName: ""; ValueData: "powershell.exe -ExecutionPolicy Bypass -WindowStyle Hidden -File ""{app}\convert_mkv_to_wav.ps1"" ""%1"""; Flags: uninsdeletekey
+; ---- link donacion --
+Root: HKCR; Subkey: "SystemFileAssociations\.mkv\shell\MediaConverterPro\shell\00donar"; ValueType: string; ValueName: "MUIVerb"; ValueData: "{cm:DonateText}"; Flags: uninsdeletekey
+Root: HKCR; Subkey: "SystemFileAssociations\.mkv\shell\MediaConverterPro\shell\00donar"; ValueType: string; ValueName: "Icon"; ValueData: "shell32.dll,176"; Flags: uninsdeletekey
+Root: HKCR; Subkey: "SystemFileAssociations\.mkv\shell\MediaConverterPro\shell\00donar\command"; ValueType: string; ValueName: ""; ValueData: "cmd.exe /c start https://www.paypal.com/donate/?hosted_button_id=TG99EUMZWEE2G"; Flags: uninsdeletekey
+
+
 [Icons]
 Name: "{group}\MediaConverter Pro"; Filename: "{app}\bin\ffmpeg.exe"; IconFilename: "{app}\bin\ffmpeg.exe"
 Name: "{group}\Uninstall MediaConverter Pro"; Filename: "{uninstallexe}"
