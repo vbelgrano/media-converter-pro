@@ -1,12 +1,5 @@
 🎵 Media Converter Pro
 
-
-
-
-
-
-
-
 🧠 Overview
 
 Media Converter Pro is a Windows media conversion toolkit designed to simplify common audio and video conversion tasks using FFmpeg and PowerShell automation.
@@ -35,19 +28,19 @@ MP4 → WAV
 MKV → WAV
 🏗️ Architecture
 Windows Explorer Context Menu
-            ↓
+↓
 PowerShell Automation Scripts
-            ↓
+↓
 FFmpeg Conversion Engine
-            ↓
+↓
 Generated Output Files
 📂 Project Structure
 src/
 ├── ffmpeg/
-│   ├── convert_m4a_to_mp3.ps1
-│   ├── convert_mp4_to_gif.ps1
-│   ├── convert_wav_to_mp3.ps1
-│   └── ...
+│ ├── convert_m4a_to_mp3.ps1
+│ ├── convert_mp4_to_gif.ps1
+│ ├── convert_wav_to_mp3.ps1
+│ └── ...
 ├── icono.ico
 ├── setup.iss
 └── license.txt
@@ -83,4 +76,14 @@ Víctor M. Belgrano
 
 📜 License
 
-This project is intended for educational, professional, and portfolio purposes.
+This project is licensed under the MIT License.
+
+See the LICENSE file for more details.
+
+☕ Support the project
+
+If you find this tool useful, you can support its development:
+
+👉 https://www.paypal.com/donate/?hosted_button_id=TG99EUMZWEE2G
+
+Donations are optional and help maintain and improve the project.

@@ -1,26 +1,21 @@
-END USER LICENSE AGREEMENT - MEDIACONVERTER PRO
+MIT License
 
-1. GRANT OF LICENSE
-discovirtual.es grants you a non-exclusive, non-transferable license to use MediaConverter Pro for personal and non-commercial purposes.
+Copyright (c) 2026 Víctor M. Belgrano
 
-2. RESTRICTIONS
-You may not:
-- Reverse engineer, decompile, or disassemble the software
-- Redistribute, sublicense, or commercially exploit the software
-- Modify or create derivative works without explicit authorization
-- Remove any copyright or proprietary notices
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-3. INTELLECTUAL PROPERTY
-All intellectual property rights remain the exclusive property of discovirtual.es. This product includes FFmpeg licensed under LGPL/GPL. © FFmpeg contributors.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-4. NO WARRANTY
-The software is provided "AS IS" without any warranties, expressed or implied. discovirtual.es shall not be liable for any damages arising from the use of this software.
-
-5. SUPPORT
-Technical support available at: https://www.discovirtual.es
-
-6. DONATIONS
-Optional donations support future development and maintenance:
-https://www.paypal.com/donate/?hosted_button_id=TG99EUMZWEE2G
-
-By proceeding with installation, you accept all terms of this agreement.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
