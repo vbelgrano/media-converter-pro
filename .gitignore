@@ -48,3 +48,8 @@ Thumbs.db
 *.mov
 *.wmv
 
+# Build output
+output/
+
+# FFmpeg binaries (optional if bundled externally)
+src/ffmpeg/bin/
